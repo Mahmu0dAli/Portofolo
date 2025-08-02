@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #121212;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.navigation {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+section {
+  padding: 100px 200px;
+}
+
+.logo {
+  font-size: 24px;
+  color: orange;
+  font-weight: bold;
+}
+
+
+.logo1 {
+  color: rgb(245, 138, 17);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+/*nav a.active {
+  color: orange;
+}*/
+.navigation a:hover{
+  color: orange;
+
+}
+
+.btn-orange {
+  background-color: orange;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-outline {
+  border: 1px solid #999;
+  padding: 10px 20px;
+  color: #fff;
+  border-radius: 6px;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+}
+
+.hero-text p {
+  color: #aaa;
+}
+
+.hero-text h2 {
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: orange;
+  margin: 10px 0;
+}
+
+.social-icons {
+  margin: 20px 0;
+}
+
+.social-icons a {
+  color: #ccc;
+  margin-right: 15px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+}
+
+.buttons {
+  margin: 30px 0;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.stats strong {
+  font-size: 24px;
+  color: orange;
+}
+
+
+
+.hero-image img {
+  max-width: 350px;
+  border-radius: 50%;
+  border: 10px solid #1e1e1e;
+  filter: grayscale(60%);
+
+}
+ 
+
+
+.title {
+  display: flex;
+  justify-content: center;
+  color: #fff;
+  font-size: 2.2em;
+  font-weight: 800;
+  margin-bottom: 30px;
+
+}
+
+
+
+.content {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+
+
+.card {
+  background-color: #1e1e1e;
+  width: 21.25em;
+  box-shadow: 0 5px 25px rgb(1 1 1 / 17%);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px;
+  transition: 0.7s ease;
+
+}
+.card:hover {
+  transform: scale(1.1);
+}
+
+.icon {
+  color: #fff;
+  font-size: 6em;
+  text-align: center;
+}
+.info {
+  text-align: center;
+}
+.info h3 {
+  color: orange;
+  font-size: 1.2em;
+  font-weight: 700;
+  margin: 10px;
+}
+.services .content {
+  margin-top: 30px;
+
+}
+.projects {
+    background-color: #0e0d0d;
+}
+.projects .content{
+    margin-top: 30px;
+}
+
+.project-card {
+    background-color: #111111;
+    border: 1px solid rgb(7, 126, 59);
+    min-height: 14em;
+    width: 23em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px;
+    transition: 0.7s ease;
+
+}
+.project-card:hover {
+    transform: scale(1.1);
+}
+.project-card:hover .project-image{
+    opacity: 0.9;
+
+}
+.project-image img {
+    width: 100%;
+
+}
+.project-info {
+    padding: 1em;
+
+}
+.project_category{
+    font-size: 0.8em;
+    color: #ccc;
+}
+
+.project-title {
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 10px;
+}
+.more-details {
+    text-decoration: none;
+    color: rgb(7, 126, 59);
+
+}
+.more-details:hover {
+    color: #BF0426;
+}
+
+.content .icon {
+    font-size: 4.5em;
+
+}
+.content .info h3 {
+    color: orange;
+} 
+.content .info p {
+    font-size: 1.3em;
+}
+/* Tutorials Section */
+.tutorials {
+  background-color: #0e0d0d;
+  padding: 100px 200px;
+}
+
+.tutorial-card {
+  background-color: #1e1e1e;
+  width: 21.25em;
+  box-shadow: 0 5px 25px rgba(1, 1, 1, 0.17);
+  border-radius: 15px;
+  padding: 30px;
+  margin: 20px;
+  transition: 0.7s ease;
+  text-align: center;
+}
+
+.tutorial-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 165, 0, 0.2);
+}
+
+.tutorial-card .icon {
+  color: orange;
+  font-size: 4em;
+  margin-bottom: 20px;
+}
+
+.tutorial-card .info h3 {
+  color: white;
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+.tutorial-card .info p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.tutorial-card .btn-orange {
+  display: inline-block;
+  margin-top: 15px;
+}
+
+/* Portfolio Section */
+.portfolio-section {
+  padding: 100px 200px;
+  background-color: #0e0d0d;
+}
+
+.portfolio-filters {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-btn {
+  background: #1e1e1e;
+  color: #ccc;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background: orange;
+  color: #121212;
+}
+
+.portfolio-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.portfolio-item {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.5s ease;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-10px);
+}
+
+.portfolio-image {
+  position: relative;
+  height: 250px;
+}
+
+.portfolio-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  border-radius: 10px;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfolio-overlay h3 {
+  color: orange;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.portfolio-overlay p {
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.portfolio-link {
+  color: white;
+  font-size: 1.5em;
+  background: orange;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.portfolio-link:hover {
+  background: #ff8c00;
+  transform: scale(1.1);
+}
+
+/* Responsive section padding */
+section,
+.tutorials,
+.portfolio-section {
+  padding: 60px 5vw;
+}
+
+@media (max-width: 900px) {
+  section,
+  .tutorials,
+  .portfolio-section {
+    padding: 40px 2vw;
+  }
+  .hero {
+    flex-direction: column;
+    padding: 40px 2vw;
+  }
+}
